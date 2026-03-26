@@ -1,5 +1,8 @@
+"use client";
+
 import Section from "@/components/layout/Section";
 import FeatureCard from "@/components/ui/FeatureCard";
+import FadeIn from "@/components/motion/FadeIn";
 
 const features = [
   {
@@ -74,16 +77,17 @@ export default function Features() {
       </div>
 
       {/* Feature grid */}
-      <div className="relative z-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
-        {features.map((feature) => (
-          <FeatureCard
-            key={feature.title}
-            icon={feature.icon}
-            title={feature.title}
-            description={feature.description}
-            badge={feature.badge}
-            accentColor={feature.accentColor}
-          />
+      <div className="relative z-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        {features.map((feature, i) => (
+          <FadeIn key={feature.title} delay={i * 0.06}>
+            <FeatureCard
+              icon={feature.icon}
+              title={feature.title}
+              description={feature.description}
+              badge={feature.badge}
+              accentColor={feature.accentColor}
+            />
+          </FadeIn>
         ))}
       </div>
     </Section>

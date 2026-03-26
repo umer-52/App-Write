@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import FadeIn from "@/components/motion/FadeIn";
 
 export default function CTA() {
   return (
@@ -25,7 +26,7 @@ export default function CTA() {
       <div className="absolute bottom-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-white/[0.06] to-transparent" />
 
       {/* ── Content ── */}
-      <div className="relative z-10 max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-8">
+      <FadeIn className="relative z-10 max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-8">
 
         {/* Icon spark */}
         <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-brand-pink/15 border border-brand-pink/25 text-2xl mb-2 animate-bounce [animation-duration:3s]">
@@ -35,12 +36,7 @@ export default function CTA() {
         {/* Headline */}
         <h2 className="text-5xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight leading-[1.05]">
           <span className="text-white">Ready to </span>
-          <span
-            className="bg-clip-text text-transparent"
-            style={{ backgroundImage: "linear-gradient(135deg, #fd366e 0%, #fe9458 100%)" }}
-          >
-            ship faster?
-          </span>
+          <span className="gradient-text">ship faster?</span>
         </h2>
 
         {/* Supporting text */}
@@ -52,9 +48,8 @@ export default function CTA() {
         {/* CTA button */}
         <div className="pt-2">
           <Link
-            href="#"
-            className="group relative inline-flex items-center justify-center gap-2.5 px-8 py-4 text-lg font-semibold text-white rounded-2xl overflow-hidden transition-all duration-300 active:scale-[0.97] shadow-[0_0_30px_rgba(253,54,110,0.4)] hover:shadow-[0_0_50px_rgba(253,54,110,0.6)]"
-            style={{ background: "linear-gradient(135deg, #fd366e 0%, #d42a5f 100%)" }}
+            href="/contact"
+            className="group relative inline-flex items-center justify-center gap-2.5 px-8 py-4 text-lg font-semibold text-white rounded-2xl overflow-hidden transition duration-300 active:scale-[0.97] shadow-[0_0_30px_rgba(253,54,110,0.4)] hover:shadow-[0_0_50px_rgba(253,54,110,0.6)] bg-gradient-to-br from-brand-pink to-brand-pink-dark"
           >
             {/* Shimmer sweep */}
             <span className="absolute inset-0 translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-700 bg-gradient-to-r from-transparent via-white/20 to-transparent skew-x-12 pointer-events-none" />
@@ -92,7 +87,7 @@ export default function CTA() {
             </span>
           ))}
         </div>
-      </div>
+      </FadeIn>
     </section>
   );
 }

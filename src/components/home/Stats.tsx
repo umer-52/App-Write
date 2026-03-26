@@ -74,7 +74,7 @@ export default function Stats() {
               className="relative p-6 rounded-2xl bg-white/[0.03] border border-white/[0.07] text-center group hover:border-brand-pink/20 transition-colors duration-300"
             >
               {/* Glow on hover */}
-              <div className="absolute inset-0 rounded-2xl bg-gradient-to-b from-brand-pink/0 to-brand-pink/0 group-hover:from-brand-pink/5 transition-all duration-500 pointer-events-none" />
+              <div className="absolute inset-0 rounded-2xl bg-gradient-to-b from-brand-pink/0 to-brand-pink/0 group-hover:from-brand-pink/5 transition duration-500 pointer-events-none" />
 
               <div className="text-3xl mb-3">{stat.icon}</div>
               <CountUp end={stat.value} suffix={stat.suffix} />

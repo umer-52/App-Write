@@ -9,7 +9,46 @@ const config: Config = {
   darkMode: "class",
   theme: {
     extend: {
+      fontFamily: {
+        sans: ["var(--font-sans)", "ui-sans-serif", "system-ui", "sans-serif"],
+        mono: ["var(--font-mono)", "ui-monospace", "monospace"],
+      },
+      fontSize: {
+        xs: ["0.75rem", { lineHeight: "1rem" }],
+        sm: ["0.875rem", { lineHeight: "1.25rem" }],
+        base: ["1rem", { lineHeight: "1.5rem" }],
+        lg: ["1.125rem", { lineHeight: "1.75rem" }],
+        xl: ["1.25rem", { lineHeight: "1.75rem" }],
+        "2xl": ["1.5rem", { lineHeight: "2rem" }],
+        "3xl": ["1.875rem", { lineHeight: "2.25rem" }],
+        "4xl": ["2.25rem", { lineHeight: "2.5rem" }],
+        "5xl": ["3rem", { lineHeight: "1.1" }],
+      },
+      spacing: {
+        18: "4.5rem",
+        22: "5.5rem",
+      },
       colors: {
+        primary: {
+          DEFAULT: "#fd366e",
+          foreground: "#ffffff",
+        },
+        secondary: {
+          DEFAULT: "#7c3aed",
+          foreground: "#ffffff",
+        },
+        accent: {
+          DEFAULT: "#fe9458",
+          foreground: "#0d0d0f",
+        },
+        muted: {
+          DEFAULT: "rgba(255, 255, 255, 0.55)",
+          foreground: "rgba(255, 255, 255, 0.45)",
+        },
+        background: {
+          DEFAULT: "#0d0d0f",
+          elevated: "#111113",
+        },
         pink: {
           50: "#fdf2f8",
           100: "#fce7f3",
@@ -40,10 +79,6 @@ const config: Config = {
         gray: {
           850: "#1a1a2e",
         },
-      },
-      fontFamily: {
-        sans: ["Inter", "system-ui", "sans-serif"],
-        mono: ["JetBrains Mono", "Fira Code", "monospace"],
       },
       backgroundImage: {
         "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",
@@ -107,6 +142,7 @@ const config: Config = {
         },
       },
       boxShadow: {
+        soft: "0 4px 24px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.08)",
         glow: "0 0 30px rgba(253, 54, 110, 0.3)",
         "glow-sm": "0 0 15px rgba(253, 54, 110, 0.2)",
         "glow-lg": "0 0 60px rgba(253, 54, 110, 0.4)",

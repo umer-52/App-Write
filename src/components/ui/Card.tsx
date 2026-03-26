@@ -20,7 +20,7 @@ export default function Card({
       className={cn(
         "relative rounded-2xl bg-white/[0.04] border border-white/[0.08] overflow-hidden",
         hover &&
-          "transition-all duration-300 hover:bg-white/[0.07] hover:border-white/[0.14] hover:-translate-y-0.5 hover:shadow-card cursor-pointer",
+          "transition duration-300 hover:bg-white/[0.07] hover:border-white/[0.14] hover:-translate-y-0.5 hover:shadow-card cursor-pointer",
         glow && "hover:shadow-glow-sm",
         className
       )}

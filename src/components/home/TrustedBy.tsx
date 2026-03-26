@@ -1,13 +1,13 @@
 const logos = [
-  { name: "Apple", width: 80 },
-  { name: "Stripe", width: 72 },
-  { name: "Vercel", width: 88 },
-  { name: "GitHub", width: 80 },
-  { name: "Linear", width: 72 },
-  { name: "Notion", width: 80 },
-  { name: "Figma", width: 64 },
-  { name: "Shopify", width: 88 },
-];
+  { name: "Apple", minW: "min-w-[80px]" },
+  { name: "Stripe", minW: "min-w-[72px]" },
+  { name: "Vercel", minW: "min-w-[88px]" },
+  { name: "GitHub", minW: "min-w-[80px]" },
+  { name: "Linear", minW: "min-w-[72px]" },
+  { name: "Notion", minW: "min-w-[80px]" },
+  { name: "Figma", minW: "min-w-[64px]" },
+  { name: "Shopify", minW: "min-w-[88px]" },
+] as const;
 
 function LogoSVG({ name }: { name: string }) {
   const map: Record<string, JSX.Element> = {
@@ -83,8 +83,7 @@ export default function TrustedBy() {
           {doubled.map((logo, i) => (
             <div
               key={i}
-              className="flex-none flex items-center justify-center mx-12 h-10"
-              style={{ minWidth: `${logo.width}px` }}
+              className={`flex-none flex items-center justify-center mx-12 h-10 ${logo.minW}`}
             >
               <LogoSVG name={logo.name} />
             </div>

@@ -82,7 +82,7 @@ export default function Pricing() {
         {plans.map((plan) => (
           <div
             key={plan.name}
-            className={`relative rounded-2xl border overflow-hidden transition-all duration-300 ${
+            className={`relative rounded-2xl border overflow-hidden transition duration-300 ${
               plan.popular
                 ? "border-brand-pink/60 shadow-glow bg-gradient-to-b from-brand-pink/[0.08] to-transparent"
                 : "border-white/[0.08] bg-white/[0.03] hover:border-white/[0.14]"
@@ -95,7 +95,7 @@ export default function Pricing() {
               </div>
             )}
 
-            <div className="p-6 space-y-6">
+            <div className="p-8 space-y-6">
               {/* Plan name + price */}
               <div className="space-y-2 pt-2">
                 <h3 className="text-lg font-semibold text-white">{plan.name}</h3>

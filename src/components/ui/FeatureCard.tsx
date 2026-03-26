@@ -78,7 +78,7 @@ export default function FeatureCard({
     <div
       className={cn(
         "group relative rounded-2xl border border-white/[0.08] bg-white/[0.03] backdrop-blur-sm overflow-hidden",
-        "transition-all duration-300 ease-out",
+        "transition duration-300 ease-out",
         "hover:-translate-y-1 hover:scale-[1.02] hover:shadow-[0_8px_40px_rgba(0,0,0,0.35)]",
         a.hoverBorder,
         className
@@ -91,7 +91,7 @@ export default function FeatureCard({
       {/* ── Inner gradient glow on hover ── */}
       <div
         className={cn(
-          "absolute inset-0 bg-gradient-to-b from-transparent to-transparent transition-all duration-500 pointer-events-none",
+          "absolute inset-0 bg-gradient-to-b from-transparent to-transparent transition duration-500 pointer-events-none",
           a.glowFrom
         )}
       />
@@ -100,7 +100,7 @@ export default function FeatureCard({
       <div className="absolute inset-0 bg-gradient-to-br from-white/[0.02] to-transparent pointer-events-none" />
 
       {/* ── Content ── */}
-      <div className="relative z-10 p-6 space-y-4">
+      <div className="relative z-10 p-8 space-y-4">
         {/* Icon + badge row */}
         <div className="flex items-start justify-between">
           <div

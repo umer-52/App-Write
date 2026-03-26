@@ -29,7 +29,7 @@ export default function TestimonialCard({
     <div
       className={cn(
         "group relative rounded-2xl border border-white/[0.08] bg-white/[0.03] backdrop-blur-sm overflow-hidden",
-        "transition-all duration-300 ease-out",
+        "transition duration-300 ease-out",
         "hover:bg-white/[0.06] hover:border-white/[0.14] hover:-translate-y-0.5 hover:shadow-[0_8px_40px_rgba(0,0,0,0.3)]",
         className
       )}

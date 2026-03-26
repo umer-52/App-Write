@@ -149,7 +149,7 @@ export default function Products() {
           <button
             key={t.id}
             onClick={() => setActive(t.id)}
-            className={`flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-medium transition-all duration-200 ${
+            className={`flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-medium transition duration-200 ${
               active === t.id
                 ? "bg-brand-pink text-white shadow-glow-sm"
                 : "bg-white/5 text-white/60 hover:bg-white/8 hover:text-white border border-white/8"
@@ -188,7 +188,7 @@ export default function Products() {
             ))}
           </ul>
 
-          <button className="flex items-center gap-2 text-sm font-semibold text-brand-pink hover:gap-3 transition-all duration-200">
+          <button className="flex items-center gap-2 text-sm font-semibold text-brand-pink hover:gap-3 transition duration-200">
             Explore {tab.label} docs
             <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
               <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
