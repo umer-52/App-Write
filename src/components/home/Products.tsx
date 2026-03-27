@@ -13,7 +13,7 @@ const tabs = [
       "Add secure authentication to your app in minutes. Support 30+ OAuth providers, magic URLs, email OTP, and custom JWTs — with optional multi-factor authentication.",
     highlights: ["30+ OAuth providers", "Magic URL & OTP", "Multi-factor auth", "Custom JWT tokens"],
     code: [
-      { tokens: [{ text: "import", type: "keyword" as const }, { text: " { Account, ID } ", type: "plain" as const }, { text: "from", type: "keyword" as const }, { text: ' "appwrite"', type: "string" as const }] },
+      { tokens: [{ text: "import", type: "keyword" as const }, { text: " { Account, ID } ", type: "plain" as const }, { text: "from", type: "keyword" as const }, { text: ' "clikkle"', type: "string" as const }] },
       { tokens: [{ text: "", type: "plain" as const }] },
       { tokens: [{ text: "const ", type: "keyword" as const }, { text: "account", type: "var" as const }, { text: " = ", type: "plain" as const }, { text: "new ", type: "keyword" as const }, { text: "Account", type: "function" as const }, { text: "(client);", type: "plain" as const }] },
       { tokens: [{ text: "", type: "plain" as const }] },
@@ -38,7 +38,7 @@ const tabs = [
       "A powerful document database with complex queries, relationships, custom permissions, and real-time subscriptions. Integrates seamlessly with your app.",
     highlights: ["Complex queries", "Real-time updates", "Document relationships", "Custom permissions"],
     code: [
-      { tokens: [{ text: "import", type: "keyword" as const }, { text: " { Databases, Query } ", type: "plain" as const }, { text: "from", type: "keyword" as const }, { text: ' "appwrite"', type: "string" as const }] },
+      { tokens: [{ text: "import", type: "keyword" as const }, { text: " { Databases, Query } ", type: "plain" as const }, { text: "from", type: "keyword" as const }, { text: ' "clikkle"', type: "string" as const }] },
       { tokens: [{ text: "", type: "plain" as const }] },
       { tokens: [{ text: "const ", type: "keyword" as const }, { text: "db", type: "var" as const }, { text: " = ", type: "plain" as const }, { text: "new ", type: "keyword" as const }, { text: "Databases", type: "function" as const }, { text: "(client);", type: "plain" as const }] },
       { tokens: [{ text: "", type: "plain" as const }] },
@@ -60,7 +60,7 @@ const tabs = [
       "Upload, manage, and serve files with automatic image transformations, CDN delivery, and granular access control for every bucket.",
     highlights: ["Image transformations", "Global CDN", "Bucket policies", "Virus scanning"],
     code: [
-      { tokens: [{ text: "import", type: "keyword" as const }, { text: " { Storage, ID } ", type: "plain" as const }, { text: "from", type: "keyword" as const }, { text: ' "appwrite"', type: "string" as const }] },
+      { tokens: [{ text: "import", type: "keyword" as const }, { text: " { Storage, ID } ", type: "plain" as const }, { text: "from", type: "keyword" as const }, { text: ' "clikkle"', type: "string" as const }] },
       { tokens: [{ text: "", type: "plain" as const }] },
       { tokens: [{ text: "const ", type: "keyword" as const }, { text: "storage", type: "var" as const }, { text: " = ", type: "plain" as const }, { text: "new ", type: "keyword" as const }, { text: "Storage", type: "function" as const }, { text: "(client);", type: "plain" as const }] },
       { tokens: [{ text: "", type: "plain" as const }] },
@@ -107,7 +107,7 @@ const tabs = [
       "Send push notifications, emails, and SMS across multiple providers. Target individual users, segments, or topics with a single unified API.",
     highlights: ["Push notifications", "Email providers", "SMS gateways", "Topic targeting"],
     code: [
-      { tokens: [{ text: "import", type: "keyword" as const }, { text: " { Messaging, ID } ", type: "plain" as const }, { text: "from", type: "keyword" as const }, { text: ' "node-appwrite"', type: "string" as const }] },
+      { tokens: [{ text: "import", type: "keyword" as const }, { text: " { Messaging, ID } ", type: "plain" as const }, { text: "from", type: "keyword" as const }, { text: ' "node-clikkle"', type: "string" as const }] },
       { tokens: [{ text: "", type: "plain" as const }] },
       { tokens: [{ text: "const ", type: "keyword" as const }, { text: "messaging", type: "var" as const }, { text: " = ", type: "plain" as const }, { text: "new ", type: "keyword" as const }, { text: "Messaging", type: "function" as const }, { text: "(client);", type: "plain" as const }] },
       { tokens: [{ text: "", type: "plain" as const }] },
@@ -139,7 +139,7 @@ export default function Products() {
         </h2>
         <p className="text-white/50 text-lg leading-relaxed">
           Every API you need to ship your product, built and maintained by the
-          Appwrite team.
+          Clikkle team.
         </p>
       </div>
 

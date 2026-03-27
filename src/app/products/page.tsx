@@ -6,7 +6,7 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Products — Appwrite",
+  title: "Products — Clikkle",
   description: "Authentication, databases, storage, functions, messaging, and more.",
 };
 
@@ -15,33 +15,33 @@ const products = [
     title: "Authentication",
     description:
       "Email, OAuth, magic links, phone OTP, and custom JWT flows with granular session control.",
-    href: "/features#auth",
+    href: "/products/auth",
   },
   {
     title: "Databases",
     description:
       "Document database with queries, relationships, permissions, and real-time subscriptions.",
-    href: "/features#databases",
+    href: "/products/database",
   },
   {
     title: "Storage",
     description: "File buckets, image transforms, CDN delivery, and access policies.",
-    href: "/features",
+    href: "/products/storage",
   },
   {
     title: "Functions",
     description: "Serverless functions in 30+ runtimes with HTTP, events, and cron triggers.",
-    href: "/features",
+    href: "/products/functions",
   },
   {
     title: "Messaging",
     description: "Email, SMS, and push templates with provider integrations.",
-    href: "/features",
+    href: "/features#messaging",
   },
   {
     title: "Realtime",
     description: "Subscribe to events and keep clients in sync with low-latency updates.",
-    href: "/features",
+    href: "/products/realtime",
   },
 ];
 

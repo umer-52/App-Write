@@ -42,17 +42,18 @@ function DashboardMockup() {
   return (
     <div className="relative w-full max-w-[520px] mx-auto lg:mx-0">
       {/* Outer glow */}
-      <div className="absolute -inset-6 bg-gradient-to-br from-brand-pink/20 via-purple-600/15 to-cyan-500/10 rounded-3xl blur-3xl opacity-70 animate-glow-pulse pointer-events-none" />
+      <div className="absolute -inset-6 bg-gradient-to-br from-brand-pink/20 via-purple-600/15 to-cyan-500/10 rounded-3xl blur-3xl opacity-70 pointer-events-none" />
+      <div className="absolute -inset-8 bg-blue-900/20 blur-[120px] rounded-full pointer-events-none" />
 
       {/* Main glass card */}
-      <div className="relative rounded-2xl border border-white/[0.10] bg-white/[0.04] backdrop-blur-xl shadow-[0_32px_64px_rgba(0,0,0,0.5)] overflow-hidden">
+      <div className="relative rounded-2xl border border-white/10 bg-white/5 backdrop-blur-md shadow-[0_32px_64px_rgba(0,0,0,0.5)] overflow-hidden">
 
         {/* ── Card header: window chrome ── */}
         <div className="flex items-center gap-2 px-4 py-3 border-b border-white/[0.07] bg-white/[0.03]">
           <span className="w-3 h-3 rounded-full bg-red-500/80" />
           <span className="w-3 h-3 rounded-full bg-yellow-500/80" />
           <span className="w-3 h-3 rounded-full bg-green-500/80" />
-          <span className="ml-auto text-xs text-white/25 font-mono">console.appwrite.io</span>
+          <span className="ml-auto text-xs text-white/25 font-mono">console.clikkle.io</span>
         </div>
 
         <div className="p-5 space-y-4">
@@ -122,7 +123,7 @@ function DashboardMockup() {
               <span className="text-white/40">.</span>
               <span className="text-green-400">setEndpoint</span>
               <span className="text-white/60">(</span>
-              <span className="text-yellow-300">&quot;https://cloud.appwrite.io&quot;</span>
+              <span className="text-yellow-300">&quot;https://cloud.clikkle.io&quot;</span>
               <span className="text-white/60">)</span>
             </p>
             <p className="pl-4">
@@ -137,7 +138,7 @@ function DashboardMockup() {
       </div>
 
       {/* ── Floating badge: Response time ── */}
-      <div className="absolute -bottom-5 -left-5 flex items-center gap-2.5 bg-dark-100/90 backdrop-blur-xl border border-white/[0.10] rounded-2xl px-4 py-2.5 shadow-glass animate-float">
+      <div className="absolute -bottom-5 -left-5 flex items-center gap-2.5 bg-dark-100/90 backdrop-blur-xl border border-white/[0.10] rounded-2xl px-4 py-2.5 shadow-glass">
         <div className="w-9 h-9 rounded-xl bg-brand-pink/15 flex items-center justify-center text-lg">⚡</div>
         <div>
           <p className="text-[10px] text-white/35">Response time</p>
@@ -146,7 +147,7 @@ function DashboardMockup() {
       </div>
 
       {/* ── Floating badge: Users online ── */}
-      <div className="absolute -top-5 -right-3 flex items-center gap-2 bg-dark-100/90 backdrop-blur-xl border border-white/[0.10] rounded-2xl px-3 py-2 shadow-glass animate-float-slow">
+      <div className="absolute -top-5 -right-3 flex items-center gap-2 bg-dark-100/90 backdrop-blur-xl border border-white/[0.10] rounded-2xl px-3 py-2 shadow-glass">
         <div className="flex -space-x-1.5">
           {["🧑", "👩", "🧑‍💻"].map((e, i) => (
             <span key={i} className="w-6 h-6 rounded-full bg-white/10 border border-white/20 flex items-center justify-center text-xs">
@@ -167,6 +168,7 @@ export default function Hero() {
 
       {/* ── Layered background ── */}
       <div className="absolute inset-0 bg-dark-400" />
+      <div className="absolute inset-0 bg-[radial-gradient(ellipse_70%_55%_at_50%_-10%,rgba(30,58,138,0.20)_0%,transparent_65%)]" />
       {/* Primary radial glow – top center pink */}
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_90%_65%_at_50%_-5%,rgba(253,54,110,0.20)_0%,transparent_65%)]" />
       {/* Secondary – bottom-left cyan */}
@@ -181,22 +183,22 @@ export default function Hero() {
       />
 
       {/* Floating blurred orbs */}
-      <div className="absolute top-1/3 left-[-8rem] w-80 h-80 bg-brand-pink/10 rounded-full blur-3xl animate-float pointer-events-none" />
-      <div className="absolute bottom-1/4 right-[-6rem] w-96 h-96 bg-purple-700/10 rounded-full blur-3xl animate-float-slow pointer-events-none" />
+      <div className="absolute top-1/3 left-[-8rem] w-80 h-80 bg-brand-pink/10 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute bottom-1/4 right-[-6rem] w-96 h-96 bg-purple-700/10 rounded-full blur-3xl pointer-events-none" />
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-cyan-600/5 rounded-full blur-3xl pointer-events-none" />
 
       {/* ── Content ── */}
-      <div className="relative z-10 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 lg:py-28">
-        <div className="grid lg:grid-cols-2 gap-14 lg:gap-20 items-center">
+      <div className="relative z-10 w-full max-w-7xl mx-auto px-[24px] sm:px-[32px] lg:px-[40px] py-[96px] lg:py-[112px]">
+        <div className="grid lg:grid-cols-2 gap-[56px] lg:gap-[80px] items-center">
 
           {/* ── Left: Text content ── */}
-          <div className="space-y-8 animate-fade-up text-center lg:text-left">
+          <div className="space-y-[24px] text-center lg:text-left">
 
             {/* Eyebrow badge */}
             <div className="inline-flex lg:flex">
               <Badge variant="pink" className="gap-2 text-xs">
                 <span className="relative flex h-2 w-2">
-                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-pink opacity-75" />
+                  <span className="absolute inline-flex h-full w-full rounded-full bg-brand-pink/40" />
                   <span className="relative inline-flex rounded-full h-2 w-2 bg-brand-pink" />
                 </span>
                 Open-source · Now with Messaging API
@@ -204,17 +206,19 @@ export default function Hero() {
             </div>
 
             {/* Headline */}
-            <div className="space-y-3">
-              <h1 className="text-5xl sm:text-6xl xl:text-7xl font-extrabold tracking-tight leading-[1.05]">
-                <span className="text-white">Your backend,</span>
+            <div className="space-y-[12px]">
+              <h1 className="tracking-tight leading-[68px] text-[56px] sm:text-[64px] sm:leading-[72px] xl:text-[72px] xl:leading-[80px]">
+                <span className="text-white font-medium">Your backend,</span>
                 <br />
-                <span className="gradient-text">minus the hassle.</span>
+                <span className="font-semibold bg-clip-text text-transparent bg-gradient-to-r from-brand-pink to-brand-orange">
+                  minus the hassle.
+                </span>
               </h1>
             </div>
 
             {/* Subheading */}
-            <p className="text-lg sm:text-xl text-white/55 leading-relaxed max-w-lg mx-auto lg:mx-0">
-              Appwrite gives your team all the core APIs needed to build any
+            <p className="text-[18px] leading-[28px] text-white/55 max-w-[520px] mx-auto lg:mx-0">
+              Clikkle gives your team all the core APIs needed to build any
               product — authentication, databases, storage, functions and more —
               in one open-source platform.
             </p>
@@ -234,11 +238,11 @@ export default function Hero() {
             </div>
 
             {/* CTA buttons */}
-            <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3 pt-1">
+            <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-[12px] pt-[8px]">
               {/* Primary */}
               <Link
                 href="/contact"
-                className="group relative inline-flex items-center justify-center gap-2 w-full sm:w-auto px-8 py-3.5 text-base font-semibold text-white rounded-lg overflow-hidden transition duration-200 active:scale-[0.97] shadow-[0_0_20px_rgba(253,54,110,0.35)] hover:shadow-[0_0_32px_rgba(253,54,110,0.55)] bg-gradient-to-br from-brand-pink to-brand-pink-dark"
+                className="group relative inline-flex items-center justify-center gap-[8px] h-[44px] w-full sm:w-auto px-[20px] text-[14px] font-semibold text-white rounded-lg overflow-hidden transition duration-200 active:scale-[0.97] shadow-[0_0_20px_rgba(253,54,110,0.35)] hover:shadow-[0_0_32px_rgba(253,54,110,0.55)] bg-gradient-to-br from-brand-pink to-brand-pink-dark"
               >
                 {/* Shimmer sweep on hover */}
                 <span className="absolute inset-0 translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-700 bg-gradient-to-r from-transparent via-white/15 to-transparent skew-x-12" />
@@ -250,8 +254,8 @@ export default function Hero() {
 
               {/* Secondary */}
               <Link
-                href="https://github.com/appwrite/appwrite"
-                className="group inline-flex items-center justify-center gap-2 w-full sm:w-auto px-8 py-3.5 text-base font-semibold text-white/70 hover:text-white rounded-lg border border-white/[0.12] hover:border-white/25 hover:bg-white/[0.06] transition duration-200 active:scale-[0.97]"
+                href="https://github.com/clikkle/clikkle"
+                className="group inline-flex items-center justify-center gap-[8px] h-[44px] w-full sm:w-auto px-[20px] text-[14px] font-semibold text-white/70 hover:text-white rounded-lg border border-white/10 bg-white/5 backdrop-blur-md hover:border-white/20 hover:bg-white/10 transition duration-200 active:scale-[0.97]"
               >
                 <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
                   <path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/>
@@ -263,14 +267,14 @@ export default function Hero() {
           </div>
 
           {/* ── Right: Dashboard mockup ── */}
-          <div className="animate-fade-up [animation-delay:150ms] [animation-fill-mode:both]">
+          <div>
             <DashboardMockup />
           </div>
         </div>
       </div>
 
       {/* Scroll hint */}
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1.5 opacity-40 hover:opacity-70 transition-opacity animate-bounce">
+      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1.5 opacity-40 hover:opacity-70 transition-opacity">
         <span className="text-[11px] text-white/60 tracking-wider uppercase">Scroll</span>
         <svg className="w-4 h-4 text-white/60" fill="none" viewBox="0 0 24 24" stroke="currentColor">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="m19 9-7 7-7-7" />

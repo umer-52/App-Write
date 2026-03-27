@@ -50,7 +50,7 @@ const features = [
     accentColor: "red" as const,
     title: "Realtime",
     description:
-      "Subscribe to any Appwrite event in real-time. Build live chats, collaborative tools, and always-in-sync user experiences.",
+      "Subscribe to any Clikkle event in real-time. Build live chats, collaborative tools, and always-in-sync user experiences.",
     badge: "< 100ms latency",
   },
 ];
@@ -71,7 +71,7 @@ export default function Features() {
           <span className="gradient-text">none of the hassle</span>
         </h2>
         <p className="text-white/50 text-lg leading-relaxed">
-          Appwrite powers your entire backend so your team can focus on
+          Clikkle powers your entire backend so your team can focus on
           building great products, not infrastructure.
         </p>
       </div>

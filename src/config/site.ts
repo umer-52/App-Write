@@ -1,5 +1,5 @@
 export const site = {
-  name: "Appwrite",
+  name: "Clikkle",
   tagline: "Your backend, minus the hassle",
 };
 
@@ -24,20 +24,20 @@ export const footerNav = {
     { label: "API Reference", href: "/docs" },
     { label: "SDKs", href: "/docs" },
     { label: "Integrations", href: "/docs" },
-    { label: "Status", href: "https://status.appwrite.io" },
+    { label: "Status", href: "https://status.clikkle.io" },
   ],
   Company: [
     { label: "About", href: "/about" },
-    { label: "Blog", href: "https://appwrite.io/blog" },
-    { label: "Careers", href: "https://appwrite.io/careers" },
+    { label: "Blog", href: "https://clikkle.io/blog" },
+    { label: "Careers", href: "https://clikkle.io/careers" },
     { label: "Press", href: "/about" },
     { label: "Contact", href: "/contact" },
   ],
   Community: [
-    { label: "Discord", href: "https://discord.gg/appwrite" },
-    { label: "GitHub", href: "https://github.com/appwrite/appwrite" },
-    { label: "Twitter", href: "https://twitter.com/appwrite" },
-    { label: "YouTube", href: "https://youtube.com/c/appwrite" },
+    { label: "Discord", href: "https://discord.gg/clikkle" },
+    { label: "GitHub", href: "https://github.com/clikkle/clikkle" },
+    { label: "Twitter", href: "https://twitter.com/clikkle" },
+    { label: "YouTube", href: "https://youtube.com/c/clikkle" },
     { label: "Newsletter", href: "/contact" },
   ],
 } as const;

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Documentation — Appwrite",
+  title: "Documentation — Clikkle",
   description: "Guides, API reference, and platform documentation.",
 };
 

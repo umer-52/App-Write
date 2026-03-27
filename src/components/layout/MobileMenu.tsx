@@ -31,7 +31,7 @@ export default function MobileMenu({ open, onClose, isActive }: MobileMenuProps)
       <aside
         ref={panelRef}
         className={cn(
-          "fixed top-0 right-0 bottom-0 z-[70] w-[min(100vw-2rem,300px)] bg-dark-100/95 backdrop-blur-2xl border-l border-white/[0.08] flex flex-col transition-transform duration-300 ease-out lg:hidden",
+          "fixed top-0 right-0 bottom-0 z-[70] w-[min(100vw-2rem,300px)] bg-white/5 backdrop-blur-md border-l border-white/10 flex flex-col transition-transform duration-300 ease-out lg:hidden",
           open ? "translate-x-0" : "translate-x-full"
         )}
         aria-label="Mobile navigation"
@@ -57,7 +57,7 @@ export default function MobileMenu({ open, onClose, isActive }: MobileMenuProps)
                 strokeLinecap="round"
               />
             </svg>
-            <span className="text-white font-bold text-lg">Appwrite</span>
+            <span className="text-white font-bold text-lg">Clikkle</span>
           </Link>
 
           <button

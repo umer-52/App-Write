@@ -68,6 +68,7 @@ const config: Config = {
           orange: "#fe9458",
           purple: "#7c3aed",
           cyan: "#06b6d4",
+          blue: "#1d4ed8",
         },
         dark: {
           50: "#18181b",
@@ -91,6 +92,8 @@ const config: Config = {
         "pink-gradient": "linear-gradient(135deg, #fd366e 0%, #fe9458 100%)",
         "purple-gradient": "linear-gradient(135deg, #7c3aed 0%, #fd366e 100%)",
         "dark-gradient": "linear-gradient(180deg, #0d0d0f 0%, #141416 100%)",
+        "hero-layered":
+          "radial-gradient(ellipse 80% 60% at 50% -10%, rgba(30,58,138,0.20) 0%, transparent 65%), radial-gradient(ellipse 70% 55% at 50% 0%, rgba(253,54,110,0.10) 0%, transparent 70%), linear-gradient(180deg, #09090b 0%, #0d0d0f 100%)",
         "shine-gradient":
           "linear-gradient(105deg, transparent 40%, rgba(255,255,255,0.08) 50%, transparent 60%)",
       },

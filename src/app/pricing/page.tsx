@@ -5,7 +5,7 @@ import Button from "@/components/ui/Button";
 import { cn } from "@/lib/utils";
 
 export const metadata: Metadata = {
-  title: "Pricing — Appwrite",
+  title: "Pricing — Clikkle",
   description: "Transparent pricing that scales with your team.",
 };
 

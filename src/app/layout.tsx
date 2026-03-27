@@ -19,23 +19,23 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Appwrite — Your backend, minus the hassle",
+  title: "Clikkle — Your backend, minus the hassle",
   description:
-    "Build like a team of hundreds. Appwrite is an open-source backend platform that provides developers with all the core APIs required to build any application.",
+    "Build like a team of hundreds. Clikkle is an open-source backend platform that provides developers with all the core APIs required to build any application.",
   keywords: [
     "backend as a service",
     "baas",
     "open source",
-    "appwrite",
+    "clikkle",
     "database",
     "authentication",
     "storage",
     "serverless",
   ],
   openGraph: {
-    title: "Appwrite — Your backend, minus the hassle",
+    title: "Clikkle — Your backend, minus the hassle",
     description:
-      "Build like a team of hundreds. Appwrite is an open-source backend platform.",
+      "Build like a team of hundreds. Clikkle is an open-source backend platform.",
     type: "website",
   },
 };
@@ -51,7 +51,7 @@ export default function RootLayout({
       className={`dark ${inter.variable} ${jetbrainsMono.variable}`}
       suppressHydrationWarning
     >
-      <body className="bg-background text-white font-sans antialiased overflow-x-hidden">
+      <body className="bg-background text-white font-sans antialiased overflow-x-hidden bg-[radial-gradient(ellipse_80%_50%_at_50%_-10%,rgba(30,58,138,0.20)_0%,transparent_60%),linear-gradient(180deg,#09090b_0%,#0d0d0f_100%)]">
         <Navbar />
         <main>{children}</main>
         <Footer />

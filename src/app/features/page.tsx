@@ -4,7 +4,7 @@ import PageHeader from "@/components/pages/PageHeader";
 import FadeIn from "@/components/motion/FadeIn";
 
 export const metadata: Metadata = {
-  title: "Features — Appwrite",
+  title: "Features — Clikkle",
   description: "Deep dive into authentication, databases, storage, and more.",
 };
 

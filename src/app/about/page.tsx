@@ -4,7 +4,7 @@ import PageHeader from "@/components/pages/PageHeader";
 import GlassCard from "@/components/ui/GlassCard";
 
 export const metadata: Metadata = {
-  title: "About — Appwrite",
+  title: "About — Clikkle",
   description: "The team behind the open-source backend platform.",
 };
 
@@ -24,7 +24,7 @@ export default function AboutPage() {
       <Container className="relative z-10 py-24 lg:py-28">
         <PageHeader
           title="About"
-          description="Appwrite is built by a global team of contributors and a core company focused on developer experience."
+          description="Clikkle is built by a global team of contributors and a core company focused on developer experience."
         />
         <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 list-none p-0 m-0">
           {team.map((m) => (

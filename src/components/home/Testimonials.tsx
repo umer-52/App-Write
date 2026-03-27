@@ -7,7 +7,7 @@ import TestimonialCard from "@/components/ui/TestimonialCard";
 const testimonials = [
   {
     quote:
-      "Appwrite saves us weeks of backend work. We shipped our MVP in 3 days instead of 3 weeks — the Auth and Database APIs are incredibly clean and well-thought-out.",
+      "Clikkle saves us weeks of backend work. We shipped our MVP in 3 days instead of 3 weeks — the Auth and Database APIs are incredibly clean and well-thought-out.",
     name: "Sarah Chen",
     role: "CTO",
     company: "Flowbit",
@@ -25,7 +25,7 @@ const testimonials = [
   },
   {
     quote:
-      "We replaced our entire Firebase setup with Appwrite in a weekend. Self-hosting gives us full control over data privacy — which our enterprise clients require.",
+      "We replaced our entire Firebase setup with Clikkle in a weekend. Self-hosting gives us full control over data privacy — which our enterprise clients require.",
     name: "Priya Sharma",
     role: "Founder",
     company: "DataVault",
@@ -34,7 +34,7 @@ const testimonials = [
   },
   {
     quote:
-      "Realtime subscriptions in Appwrite are a game-changer. Building a collaborative whiteboard that syncs instantly was surprisingly straightforward.",
+      "Realtime subscriptions in Clikkle are a game-changer. Building a collaborative whiteboard that syncs instantly was surprisingly straightforward.",
     name: "Tom Eriksson",
     role: "Product Engineer",
     company: "Collab.io",
@@ -43,7 +43,7 @@ const testimonials = [
   },
   {
     quote:
-      "The open-source community around Appwrite is exceptional. Every question I've had was answered in minutes, and the docs are genuinely top-tier.",
+      "The open-source community around Clikkle is exceptional. Every question I've had was answered in minutes, and the docs are genuinely top-tier.",
     name: "Aisha Ibrahim",
     role: "Full-Stack Developer",
     company: "NativeApps",
@@ -61,7 +61,7 @@ const testimonials = [
   },
   {
     quote:
-      "Migrating from Supabase to Appwrite was seamless. The permission system is far more flexible, and we haven't looked back since.",
+      "Migrating from Supabase to Clikkle was seamless. The permission system is far more flexible, and we haven't looked back since.",
     name: "Leila Fernandez",
     role: "Engineering Manager",
     company: "ShipFast",
@@ -120,7 +120,7 @@ export default function Testimonials() {
         </p>
         <h2 className="text-4xl sm:text-5xl font-extrabold text-white leading-tight">
           Developers{" "}
-          <span className="gradient-text">love Appwrite</span>
+          <span className="gradient-text">love Clikkle</span>
         </h2>
         <p className="text-white/50 text-lg">
           Don&apos;t take our word for it — here&apos;s what builders around the world are saying.

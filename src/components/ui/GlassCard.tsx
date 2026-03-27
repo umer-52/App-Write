@@ -15,13 +15,13 @@ const sizeClasses = {
 };
 
 const blurClasses = {
-  low: "backdrop-blur-sm md:backdrop-blur-md",
-  medium: "backdrop-blur-md md:backdrop-blur-lg",
-  high: "backdrop-blur-md md:backdrop-blur-xl",
+  low: "backdrop-blur-md",
+  medium: "backdrop-blur-md",
+  high: "backdrop-blur-md",
 };
 
 const tintClasses = {
-  white: "bg-white/[0.04] border-white/[0.10]",
+  white: "bg-white/5 border-white/10",
   primary: "bg-primary/[0.08] border-primary/25",
   accent: "bg-accent/[0.08] border-accent/25",
 };

@@ -17,7 +17,7 @@ export default function Section({
   return (
     <section
       id={id}
-      className={cn("relative w-full py-20 lg:py-28", className)}
+      className={cn("relative w-full py-[96px] lg:py-[112px]", className)}
       {...props}
     >
       <Container>{children}</Container>

@@ -41,18 +41,18 @@ export default function Navbar() {
         className={cn(
           "fixed top-0 left-0 right-0 z-50 transition duration-300",
           scrolled
-            ? "bg-dark-300/80 backdrop-blur-xl border-b border-white/[0.07] shadow-[0_1px_40px_rgba(0,0,0,0.5)]"
+            ? "bg-white/5 backdrop-blur-md border-b border-white/10 shadow-[0_1px_40px_rgba(0,0,0,0.45)]"
             : "bg-transparent"
         )}
       >
         <nav
           aria-label="Main"
-          className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center"
+          className="max-w-7xl mx-auto px-[24px] sm:px-[32px] lg:px-[40px] h-[72px] flex items-center"
         >
           <Link
             href="/"
             className="flex items-center gap-2.5 shrink-0 group"
-            aria-label="Appwrite home"
+            aria-label="Clikkle home"
           >
             <svg viewBox="0 0 32 32" fill="none" className="w-8 h-8" aria-hidden>
               <rect width="32" height="32" rx="8" fill="#fd366e" />
@@ -71,17 +71,17 @@ export default function Navbar() {
               />
             </svg>
             <span className="text-white font-bold text-xl tracking-tight group-hover:text-brand-pink transition-colors duration-200">
-              Appwrite
+              Clikkle
             </span>
           </Link>
 
-          <ul className="hidden lg:flex items-center gap-1 mx-auto">
+          <ul className="hidden lg:flex items-center gap-[24px] mx-auto">
             {navLinks.map((link) => (
               <li key={link.href}>
                 <Link
                   href={link.href}
                   className={cn(
-                    "group relative px-4 py-2 text-sm font-medium rounded-lg transition duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 focus-visible:ring-offset-2 focus-visible:ring-offset-dark-300",
+                    "group relative px-[12px] py-[8px] text-[14px] font-medium rounded-lg transition duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 focus-visible:ring-offset-2 focus-visible:ring-offset-dark-300",
                     isActive(link.href)
                       ? "text-white bg-white/[0.08]"
                       : "text-white/60 hover:text-white hover:bg-white/[0.06]"
@@ -91,7 +91,7 @@ export default function Navbar() {
                   {link.label}
                   <span
                     className={cn(
-                      "absolute inset-x-4 bottom-1.5 h-px bg-brand-pink rounded-full transition-transform duration-200 origin-left",
+                      "absolute inset-x-[12px] bottom-[6px] h-px bg-brand-pink rounded-full transition-transform duration-200 origin-left",
                       isActive(link.href) ? "scale-x-100" : "scale-x-0 group-hover:scale-x-100"
                     )}
                     aria-hidden
@@ -101,16 +101,16 @@ export default function Navbar() {
             ))}
           </ul>
 
-          <div className="hidden lg:flex items-center gap-3 shrink-0 ml-auto lg:ml-0">
+          <div className="hidden lg:flex items-center gap-[16px] shrink-0 ml-auto lg:ml-0">
             <Link
               href="/contact"
-              className="text-sm font-medium text-white/60 hover:text-white transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 rounded-md px-1"
+              className="text-[14px] font-medium text-white/60 hover:text-white transition-colors duration-150 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50 rounded-md px-[4px]"
             >
               Sign in
             </Link>
             <Link
               href="/contact"
-              className="inline-flex items-center gap-1.5 bg-primary hover:bg-brand-pink-dark text-white text-sm font-semibold px-4 py-2 rounded-lg shadow-glow-sm hover:shadow-glow transition duration-200 active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50"
+              className="inline-flex items-center gap-[8px] h-[40px] bg-primary hover:bg-brand-pink-dark text-white text-[14px] font-semibold px-[16px] rounded-lg shadow-glow-sm hover:shadow-glow transition duration-200 active:scale-[0.97] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary/50"
             >
               Get Started
               <ArrowRight className="w-3.5 h-3.5" aria-hidden />

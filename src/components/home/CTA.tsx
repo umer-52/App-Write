@@ -17,9 +17,9 @@ export default function CTA() {
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_50%_40%_at_15%_15%,rgba(254,148,88,0.10)_0%,transparent_55%)]" />
 
       {/* Animated glow orbs */}
-      <div className="absolute left-1/2 bottom-[-6rem] -translate-x-1/2 w-[600px] h-[300px] bg-brand-pink/15 rounded-full blur-[100px] animate-glow-pulse pointer-events-none" />
-      <div className="absolute top-[-4rem] right-[10%] w-64 h-64 bg-purple-600/10 rounded-full blur-3xl animate-float-slow pointer-events-none" />
-      <div className="absolute top-1/2 left-[5%] w-48 h-48 bg-brand-orange/10 rounded-full blur-3xl animate-float pointer-events-none" />
+      <div className="absolute left-1/2 bottom-[-6rem] -translate-x-1/2 w-[600px] h-[300px] bg-brand-pink/15 rounded-full blur-[100px] pointer-events-none" />
+      <div className="absolute top-[-4rem] right-[10%] w-64 h-64 bg-purple-600/10 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-1/2 left-[5%] w-48 h-48 bg-brand-orange/10 rounded-full blur-3xl pointer-events-none" />
 
       {/* Top/bottom accent lines */}
       <div className="absolute top-0 inset-x-0 h-px bg-gradient-to-r from-transparent via-brand-pink/40 to-transparent" />
@@ -29,7 +29,7 @@ export default function CTA() {
       <FadeIn className="relative z-10 max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-8">
 
         {/* Icon spark */}
-        <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-brand-pink/15 border border-brand-pink/25 text-2xl mb-2 animate-bounce [animation-duration:3s]">
+        <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-brand-pink/15 border border-brand-pink/25 text-2xl mb-2">
           🚀
         </div>
 
@@ -41,7 +41,7 @@ export default function CTA() {
 
         {/* Supporting text */}
         <p className="text-lg sm:text-xl text-white/55 leading-relaxed max-w-xl mx-auto">
-          Join 500,000+ developers building with Appwrite. 
+          Join 500,000+ developers building with Clikkle.
           Start free — no credit card, no limits on learning.
         </p>
 
@@ -55,7 +55,7 @@ export default function CTA() {
             <span className="absolute inset-0 translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-700 bg-gradient-to-r from-transparent via-white/20 to-transparent skew-x-12 pointer-events-none" />
 
             {/* Pulsing ring */}
-            <span className="absolute inset-0 rounded-2xl ring-2 ring-brand-pink/30 animate-ping opacity-20 pointer-events-none" />
+            <span className="absolute inset-0 rounded-2xl ring-2 ring-brand-pink/30 opacity-20 pointer-events-none" />
 
             Start building for free
             <svg

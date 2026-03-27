@@ -19,7 +19,7 @@ const Button = forwardRef<HTMLButtonElement, ButtonProps>(
       primary:
         "bg-brand-pink hover:bg-brand-pink-dark text-white shadow-glow-sm hover:shadow-glow active:scale-[0.98]",
       secondary:
-        "bg-white/8 hover:bg-white/12 text-white border border-white/10 hover:border-white/20 backdrop-blur-sm active:scale-[0.98]",
+        "bg-white/5 hover:bg-white/10 text-white border border-white/10 hover:border-white/20 backdrop-blur-md active:scale-[0.98]",
       outline:
         "bg-transparent border border-white/20 hover:border-brand-pink/60 text-white hover:text-brand-pink active:scale-[0.98]",
       ghost:
@@ -27,9 +27,9 @@ const Button = forwardRef<HTMLButtonElement, ButtonProps>(
     };
 
     const sizes = {
-      sm: "text-xs px-3 py-1.5 h-8",
-      md: "text-sm px-4 py-2 h-9",
-      lg: "text-base px-6 py-3 h-11",
+      sm: "text-[12px] px-[12px] h-[32px]",
+      md: "text-[14px] px-[16px] h-[36px]",
+      lg: "text-[14px] px-[20px] h-[44px]",
     };
 
     return (

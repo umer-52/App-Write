@@ -1,11 +1,18 @@
+ "use client";
+
+import { useMemo, useState } from "react";
 import Section from "@/components/layout/Section";
 import Button from "@/components/ui/Button";
 
 const plans = [
   {
     name: "Free",
-    price: "$0",
-    period: "forever",
+    monthlyPrice: 0,
+    yearlyPrice: 0,
+    currencySymbol: "$",
+    periodMonthly: "per project / month",
+    periodYearly: "per project / year",
+    billed: "forever",
     description: "For personal projects and exploration.",
     cta: "Get started",
     ctaVariant: "secondary" as const,
@@ -22,8 +29,11 @@ const plans = [
   },
   {
     name: "Pro",
-    price: "$15",
-    period: "per project / month",
+    monthlyPrice: 15,
+    yearlyPrice: 144,
+    currencySymbol: "$",
+    periodMonthly: "per project / month",
+    periodYearly: "per project / year",
     description: "For growing teams that need more scale.",
     cta: "Start free trial",
     ctaVariant: "primary" as const,
@@ -42,8 +52,11 @@ const plans = [
   },
   {
     name: "Scale",
-    price: "Custom",
-    period: "contact us",
+    monthlyPrice: null as number | null,
+    yearlyPrice: null as number | null,
+    currencySymbol: "$",
+    periodMonthly: "contact us",
+    periodYearly: "contact us",
     description: "For enterprises with advanced needs.",
     cta: "Talk to sales",
     ctaVariant: "outline" as const,
@@ -63,6 +76,27 @@ const plans = [
 ];
 
 export default function Pricing() {
+  const [billing, setBilling] = useState<"monthly" | "yearly">("monthly");
+
+  const displayPlans = useMemo(() => {
+    return plans.map((p) => {
+      if (p.monthlyPrice == null || p.yearlyPrice == null) {
+        return {
+          ...p,
+          priceLabel: "Custom",
+          periodLabel: billing === "monthly" ? p.periodMonthly : p.periodYearly,
+        };
+      }
+
+      const amount = billing === "monthly" ? p.monthlyPrice : p.yearlyPrice;
+      const isFree = amount === 0;
+      const priceLabel = isFree ? `${p.currencySymbol}0` : `${p.currencySymbol}${amount}`;
+      const periodLabel = isFree ? p.billed : billing === "monthly" ? p.periodMonthly : p.periodYearly;
+
+      return { ...p, priceLabel, periodLabel };
+    });
+  }, [billing]);
+
   return (
     <Section id="pricing" className="bg-[#0a0a0c]">
       <div className="text-center max-w-2xl mx-auto mb-14 space-y-4">
@@ -78,8 +112,45 @@ export default function Pricing() {
         </p>
       </div>
 
+      {/* Billing toggle */}
+      <div className="flex justify-center mb-10">
+        <div
+          className="inline-flex items-center gap-1 rounded-2xl border border-white/[0.10] bg-white/[0.03] backdrop-blur-sm p-1"
+          role="group"
+          aria-label="Billing period"
+        >
+          <button
+            type="button"
+            onClick={() => setBilling("monthly")}
+            className={`px-4 py-2 rounded-xl text-sm font-semibold transition ${
+              billing === "monthly"
+                ? "bg-white/[0.08] text-white"
+                : "text-white/60 hover:text-white hover:bg-white/[0.04]"
+            }`}
+            aria-pressed={billing === "monthly"}
+          >
+            Monthly
+          </button>
+          <button
+            type="button"
+            onClick={() => setBilling("yearly")}
+            className={`px-4 py-2 rounded-xl text-sm font-semibold transition ${
+              billing === "yearly"
+                ? "bg-white/[0.08] text-white"
+                : "text-white/60 hover:text-white hover:bg-white/[0.04]"
+            }`}
+            aria-pressed={billing === "yearly"}
+          >
+            Yearly
+            <span className="ml-2 text-[11px] font-bold text-brand-pink bg-brand-pink/15 px-2 py-0.5 rounded-full">
+              Save
+            </span>
+          </button>
+        </div>
+      </div>
+
       <div className="grid md:grid-cols-3 gap-5 items-start">
-        {plans.map((plan) => (
+        {displayPlans.map((plan) => (
           <div
             key={plan.name}
             className={`relative rounded-2xl border overflow-hidden transition duration-300 ${
@@ -100,12 +171,16 @@ export default function Pricing() {
               <div className="space-y-2 pt-2">
                 <h3 className="text-lg font-semibold text-white">{plan.name}</h3>
                 <div className="flex items-end gap-1.5">
-                  <span className="text-4xl font-extrabold text-white">
-                    {plan.price}
+                  <span className="text-4xl font-extrabold text-white tabular-nums transition-opacity duration-200">
+                    {plan.priceLabel}
                   </span>
-                  {plan.price !== "Custom" && (
+                  {plan.priceLabel !== "Custom" ? (
                     <span className="text-sm text-white/40 mb-1.5 leading-tight">
-                      {plan.period}
+                      {plan.periodLabel}
+                    </span>
+                  ) : (
+                    <span className="text-sm text-white/40 mb-1.5 leading-tight">
+                      {plan.periodLabel}
                     </span>
                   )}
                 </div>
