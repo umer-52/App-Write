@@ -1,0 +1,136 @@
+APPWRITE CLONE — CUSTOM PROMPT PACK V5
+
+PROMPT 1 — Expand Product Pages
+Extend the existing project to support full Appwrite-style product pages.
+
+DO NOT rebuild existing components — reuse them.
+
+CREATE ROUTES:
+- /products/auth
+- /products/database
+- /products/storage
+- /products/functions
+- /products/realtime
+
+FOR EACH PAGE:
+- Use existing Container, Section, Button
+- Compose using reusable product components
+
+CREATE NEW COMPONENTS:
+/components/product/
+- ProductHero
+- ProductFeatureSection
+- ProductCodeBlock
+- ProductUseCase
+- ProductSidebar
+
+RULES:
+- No duplication of layout logic
+- All sections must be reusable via props
+- Maintain current design system
+
+OUTPUT:
+- One complete product page (Auth) as template
+
+
+PROMPT 2 — Sticky Sidebar
+Add a sticky sidebar navigation to product pages.
+
+FEATURES:
+- Sidebar sticks below navbar
+- Links scroll to sections
+- Active section highlights while scrolling
+
+IMPLEMENT:
+- Intersection Observer hook
+- Smooth scroll behavior
+
+ACCESSIBILITY:
+- <nav> with aria-label
+- Keyboard navigable links
+
+OUTPUT:
+- ProductSidebar component
+- useActiveSection hook
+
+
+PROMPT 3 — CodeBlock Upgrade
+Upgrade existing code block into Appwrite-style interactive component.
+
+FEATURES:
+- Tabs (JavaScript, Python, etc.)
+- Copy-to-clipboard button
+- Active tab highlighting
+
+STATE:
+- useState for tab switching
+
+FUNCTION:
+- navigator.clipboard.writeText()
+
+OUTPUT:
+- Updated CodeBlock component
+
+
+PROMPT 4 — Pricing Interaction
+Enhance existing pricing component.
+
+ADD:
+- Monthly / Yearly toggle
+- Dynamic price switching
+- Smooth transition
+
+OUTPUT:
+- Updated pricing component
+
+
+PROMPT 5 — Animation Optimization
+Optimize animations for performance.
+
+REMOVE animations from:
+- Hero main text
+- Navbar
+- Footer
+
+KEEP animations only on:
+- Feature cards
+- Testimonials
+
+UPDATE:
+- Add viewport={{ once: true }}
+
+REPLACE:
+- Simple animations → CSS transitions
+
+OUTPUT:
+- Updated animation usage
+
+
+PROMPT 6 — LCP Fix
+Optimize Hero section for better LCP.
+
+CHANGES:
+- Remove animation delay from main heading
+- Ensure immediate render
+
+IF using images:
+- Add priority and loading="eager"
+
+GOAL:
+- LCP < 2.5s
+
+OUTPUT:
+- Updated Hero component
+
+
+PROMPT 7 — Pixel Refinement
+Refine UI spacing and proportions to match Appwrite.
+
+ADJUST:
+- Section padding consistency
+- 8px spacing system
+- Border radius normalization
+- Typography alignment
+
+OUTPUT:
+- Updated UI components
